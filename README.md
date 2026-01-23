@@ -3,3 +3,6 @@
 
 ## About Me
 Hello, I am Desthiny T. Dumagan, a second-year BS Information Technology student at Ateneo de Davao University. At this stage of my life, I am particularly interested in learning more about web development and application development.
+
+## Skills
+https://img.shields.io/badge/logo-javascript-blue?logo=javascript
