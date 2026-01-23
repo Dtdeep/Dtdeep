@@ -1,4 +1,5 @@
-<img width="600" height="200" alt="Github Banner" src="https://github.com/user-attachments/assets/b0fc08da-8ed5-40a1-8829-527fa125b8e3" />
+<img width="1280" height="320" alt="Untitled design" src="https://github.com/user-attachments/assets/ab86490f-9eec-4998-bc15-9dd499c9a035" />
+
 
 ## About Me
 Hello, I am Desthiny T. Dumagan, a second-year BS Information Technology student at Ateneo de Davao University. At this stage of my life, I am particularly interested in learning more about web development and application development.
