@@ -16,4 +16,5 @@ I am second-year BS Information Technology student at Ateneo de Davao University
 
 # Currently Working:
 I am actively working toward completing a full-stack JavaScript course in:
+
 ![The Odin Project](https://img.shields.io/badge/The_Odin_Project-%23A9792B.svg?style=for-the-badge&logo=theodinproject&logoColor=white)
